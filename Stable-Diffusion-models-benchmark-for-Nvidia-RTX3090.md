@@ -3,6 +3,7 @@ Benchmark done on Intel(R) Core(TM) i3-9100F CPU @ 3.60GHz, 24GB RAM 2400, and 1
 
 In addition:
 > Using device_type cuda
+
 > xformers memory-efficient attention is available and enabled
 
 number of steps: 25
